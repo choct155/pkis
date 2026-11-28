@@ -6,12 +6,14 @@ collection_chapter: 8
 collection_order: 24
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/shen-kolmogorov-2017/shen-kolmogorov-2017.pdf
 doi: 10.1090/surv/220
 domain:
 - information-theory
 drive_id: ''
 drive_path: ''
 id: pkis:source:shen-kolmogorov-2017
+readwise_id: 01m8h5x198ysv45bbkz8a9dccs
 source_url: ''
 status: unread
 tags:
