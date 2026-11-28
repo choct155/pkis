@@ -6,12 +6,14 @@ collection_chapter: 5
 collection_order: 12
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/bahdanau-neural-2014/bahdanau-neural-2014.pdf
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:bahdanau-neural-2014
+readwise_id: 01m8h5vdnrrjrrx39awnzmb84p
 source_url: https://arxiv.org/abs/1409.0473
 status: unread
 tags:
