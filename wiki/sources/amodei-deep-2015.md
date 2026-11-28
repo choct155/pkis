@@ -6,12 +6,14 @@ collection_chapter: 4
 collection_order: 9
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/amodei-deep-2015/amodei-deep-2015.pdf
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:amodei-deep-2015
+readwise_id: 01m8h5v5pb2328g4yqa6sd003q
 source_url: https://arxiv.org/abs/1512.02595
 status: unread
 tags:
