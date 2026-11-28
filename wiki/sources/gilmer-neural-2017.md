@@ -6,12 +6,14 @@ collection_chapter: 7
 collection_order: 20
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/gilmer-neural-2017/gilmer-neural-2017.pdf
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:gilmer-neural-2017
+readwise_id: 01m8h5wc6zmkc5n1rgpswxwr1a
 source_url: https://arxiv.org/abs/1704.01212
 status: unread
 tags:
