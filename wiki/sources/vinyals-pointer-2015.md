@@ -6,12 +6,14 @@ collection_chapter: 5
 collection_order: 13
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/vinyals-pointer-2015/vinyals-pointer-2015.pdf
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:vinyals-pointer-2015
+readwise_id: 01m8h5vhch3pmx433qm5bye0cp
 source_url: https://arxiv.org/abs/1506.03134
 status: unread
 tags:
