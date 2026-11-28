@@ -6,6 +6,7 @@ collection_chapter: 7
 collection_order: 21
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/santoro-relational-2018/santoro-relational-2018.pdf
 doi: ''
 domain:
 - deep-learning
@@ -13,6 +14,7 @@ domain:
 drive_id: ''
 drive_path: ''
 id: pkis:source:santoro-relational-2018
+readwise_id: 01m8h5wgz6bv3qycvyfgs21jm7
 source_url: https://arxiv.org/abs/1806.01822
 status: unread
 tags:
