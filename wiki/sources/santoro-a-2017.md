@@ -6,6 +6,7 @@ collection_chapter: 7
 collection_order: 19
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/santoro-a-2017/santoro-relation-networks-2017.pdf
 doi: ''
 domain:
 - deep-learning
@@ -13,6 +14,7 @@ domain:
 drive_id: ''
 drive_path: ''
 id: pkis:source:santoro-a-2017
+readwise_id: 01m8h5w8wa9gkfsaam5x29t83z
 source_url: https://arxiv.org/abs/1706.01427
 status: unread
 tags:
