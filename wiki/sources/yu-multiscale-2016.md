@@ -6,12 +6,14 @@ collection_chapter: 3
 collection_order: 4
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/yu-multiscale-2016/yu-multiscale-2016.pdf
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:yu-multiscale-2016
+readwise_id: 01m8h5ty90346rvevthty9vnrp
 source_url: https://arxiv.org/abs/1511.07122
 status: unread
 tags:
