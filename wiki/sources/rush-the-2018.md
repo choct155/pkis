@@ -6,12 +6,14 @@ collection_chapter: 5
 collection_order: 11
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/rush-the-2018/rush-annotated-transformer-2018.html
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:rush-the-2018
+readwise_id: 01m8h5xscbpn3jy3qdj6szth4j
 source_url: https://nlp.seas.harvard.edu/2018/04/03/attention.html
 status: unread
 tags:
