@@ -6,12 +6,14 @@ collection_chapter: 4
 collection_order: 8
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/zaremba-recurrent-2014/zaremba-recurrent-2014.pdf
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:zaremba-recurrent-2014
+readwise_id: 01m8h5v1vd91eycfarhd4kpps9
 source_url: https://arxiv.org/abs/1409.2329
 status: unread
 tags:
