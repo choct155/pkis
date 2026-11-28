@@ -7,12 +7,14 @@ collection_order: 10
 concepts: []
 date_added: '2026-10-08'
 date_updated: '2026-10-08'
+doc_path: sources/al-attention-2017/vaswani-attention-2017.pdf
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:al-attention-2017
+readwise_id: 01m8h5v9fxkj46prtb0677qb35
 slug: al-attention-2017
 source_url: https://arxiv.org/abs/1706.03762
 status: unread
