@@ -6,12 +6,14 @@ collection_chapter: 6
 collection_order: 16
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/kaplan-scaling-2020/kaplan-scaling-2020.pdf
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:kaplan-scaling-2020
+readwise_id: 01m8h5vx5wj6qtdj3pxsqmejza
 source_url: https://arxiv.org/abs/2001.08361
 status: unread
 tags:
