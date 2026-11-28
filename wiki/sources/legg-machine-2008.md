@@ -6,6 +6,7 @@ collection_chapter: 9
 collection_order: 27
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/legg-machine-2008/legg-machine-super-intelligence-2008.pdf
 doi: ''
 domain:
 - reinforcement-learning
@@ -13,6 +14,7 @@ domain:
 drive_id: ''
 drive_path: ''
 id: pkis:source:legg-machine-2008
+readwise_id: 01m8h69yhc3fpq9yqh8qjh4ndn
 source_url: https://www.vetta.org/documents/Machine_Super_Intelligence.pdf
 status: unread
 tags:
