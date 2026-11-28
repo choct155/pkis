@@ -6,12 +6,14 @@ collection_chapter: 8
 collection_order: 23
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/aaronson-the-2011/aaronson-first-law-complexodynamics-2011.html
 doi: ''
 domain:
 - information-theory
 drive_id: ''
 drive_path: ''
 id: pkis:source:aaronson-the-2011
+readwise_id: 01m8h5xz1azrc5ebbb7hjrvqgs
 source_url: https://scottaaronson.blog/?p=762
 status: unread
 tags:
