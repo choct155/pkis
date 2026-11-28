@@ -6,12 +6,14 @@ collection_chapter: 6
 collection_order: 17
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/huang-gpipe-2019/huang-gpipe-2019.pdf
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:huang-gpipe-2019
+readwise_id: 01m8h5w0pwk7g119j8p5cb3ab2
 source_url: https://arxiv.org/abs/1811.06965
 status: unread
 tags:
