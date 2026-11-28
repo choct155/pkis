@@ -6,12 +6,14 @@ collection_chapter: 3
 collection_order: 3
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/he-identity-2016/he-identity-2016.pdf
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:he-identity-2016
+readwise_id: 01m8h5ttfq4r63kkgc7dax1x1a
 source_url: https://arxiv.org/abs/1603.05027
 status: unread
 tags:
