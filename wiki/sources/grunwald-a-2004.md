@@ -6,12 +6,14 @@ collection_chapter: 8
 collection_order: 25
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/grunwald-a-2004/grunwald-mdl-tutorial-2004.pdf
 doi: ''
 domain:
 - information-theory
 drive_id: ''
 drive_path: ''
 id: pkis:source:grunwald-a-2004
+readwise_id: 01m8h5wv16maz6whg37cxzey2a
 source_url: https://arxiv.org/abs/math/0406077
 status: unread
 tags:
