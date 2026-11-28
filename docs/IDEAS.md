@@ -18,6 +18,21 @@ Format:
 
 ---
 
+## Evidentiary and causal-claim extensions for IKS integration
+**Date logged:** 2026-11-28
+**Source:** Claude chat: IKS v2 design — causal linkage (2026-11-28)
+**Idea:** PKIS becomes the home for IKS v2's causal and theoretical claims and their evidence; IKS holds data, identity and fields, and produces findings. Mapping: constructs = concept nodes; causal claims = hypothesis nodes; named rival models = research clusters; evidence = finding nodes; proposal→promotion lifecycle = staging gate; field→construct measurement links = operational references (source_system: iks). Three schema gaps to close:
+
+1. Disconfirming evidence: add an `evidence-against` predicate (today only `evidence-for` exists, so the graph can only accumulate support). Add an identification-strength field on findings (e.g. event-study / local-projection / correlational).
+
+2. Machine-checkable causal claims: a `causal-claim` subtype of hypothesis with structured frontmatter — from (construct IRI), to (construct IRI), edge_type (definitional | model-implied | behavioural-causal), sign, lag, regime_conditions, model membership — so the IKS critic agent can check analyst claims against stated edges mechanically rather than against prose.
+
+3. Reproducible findings: extend finding source_pointer with as_of date, data vintage / knowledge_time cutoff, and code version, so a finding can be re-derived after data revisions. Depends on IKS procedural lineage (parked).
+**Relation to existing system:** Extends hypothesis and finding node types and the edge-predicate set; extends the operational-reference mechanism to a second source system (IKS) alongside mnemon/OpGraph.
+**Open questions:** Valence as a separate predicate vs. an attribute on evidence-for (leaning separate predicate for graph clarity and edge-weight semantics). Whether causal-claim is a hypothesis subtype or its own special node type. Edge-weight value for evidence-against. How the IKS critic should behave when PKIS is unreachable (must fail loudly, never skip checks).
+**Status:** open
+
+
 ## Write path test
 **Date logged:** 2026-07-06
 **Source:** Claude chat: write path validation
