@@ -6,12 +6,14 @@ collection_chapter: 3
 collection_order: 5
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/li-stanford-2015/cs231n-course-notes.html
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:li-stanford-2015
+readwise_id: 01m8h5y3ck1nr0e9nkfwyx5psf
 source_url: https://cs231n.github.io/
 status: unread
 tags:
