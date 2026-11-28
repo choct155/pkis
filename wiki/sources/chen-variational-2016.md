@@ -6,12 +6,14 @@ collection_chapter: 7
 collection_order: 18
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/chen-variational-2016/chen-variational-2016.pdf
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:chen-variational-2016
+readwise_id: 01m8h5w4805430mhn8ww3xejdr
 source_url: https://arxiv.org/abs/1611.02731
 status: unread
 tags:
