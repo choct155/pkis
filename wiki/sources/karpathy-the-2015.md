@@ -6,12 +6,14 @@ collection_chapter: 4
 collection_order: 6
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/karpathy-the-2015/karpathy-rnn-effectiveness-2015.html
 doi: ''
 domain:
 - deep-learning
 drive_id: ''
 drive_path: ''
 id: pkis:source:karpathy-the-2015
+readwise_id: 01m8h5xdtezcy5bnyn30nh889a
 source_url: http://karpathy.github.io/2015/05/21/rnn-effectiveness/
 status: unread
 tags:
