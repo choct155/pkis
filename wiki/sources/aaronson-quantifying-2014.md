@@ -6,12 +6,14 @@ collection_chapter: 8
 collection_order: 22
 concepts: []
 date_added: '2026-10-08'
+doc_path: sources/aaronson-quantifying-2014/aaronson-coffee-automaton-2014.pdf
 doi: ''
 domain:
 - information-theory
 drive_id: ''
 drive_path: ''
 id: pkis:source:aaronson-quantifying-2014
+readwise_id: 01m8h5wp83vjjwztmwc2sez6zz
 source_url: https://arxiv.org/abs/1405.6903
 status: unread
 tags:
