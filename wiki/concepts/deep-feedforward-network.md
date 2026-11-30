@@ -12,7 +12,7 @@ component_scores:
   transfer: null
 coverage: 1
 date_created: '2026-06-11'
-date_updated: '2026-06-20'
+date_updated: '2026-11-30'
 domain:
 - machine-learning
 - deep-learning
@@ -31,6 +31,7 @@ sources:
 - goodfellow-deeplearning-ch06
 - goodfellow-deeplearning
 - nielsen-nndl-ch06
+- he-deep-residual-2015
 tags:
 - feedforward
 - MLP
