@@ -10,7 +10,7 @@ component_scores:
   structure: null
 coverage: 1
 date_created: '2026-06-11'
-date_updated: '2026-11-09'
+date_updated: '2026-11-30'
 domain:
 - machine-learning
 - artificial-intelligence
@@ -31,6 +31,7 @@ sources:
 - petersen-mathematical-2024
 - he-deep-2015
 - amodei-deep-2015
+- he-deep-residual-2015
 specializes:
 - neural-networks
 tags:
