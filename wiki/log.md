@@ -27878,3 +27878,6 @@
 
 ## [2026-11-30] edit | edit_node
 - pkis:concept:deep-feedforward-network: fields=['sources'] sections=[]
+
+## [2026-11-30] edit | edit_node
+- pkis:technique:convolutional-neural-network-architecture: fields=['sources'] sections=[]

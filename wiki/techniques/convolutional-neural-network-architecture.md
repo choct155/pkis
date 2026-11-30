@@ -13,7 +13,7 @@ contrasts-with:
 - tangent-propagation
 coverage: 1
 date_created: '2026-06-11'
-date_updated: '2026-10-12'
+date_updated: '2026-11-30'
 domain:
 - machine-learning
 - computer-vision
@@ -28,6 +28,7 @@ sources:
 - bishop-prml-ch05
 - nielsen-nndl-ch06
 - yu-multiscale-2016
+- he-deep-residual-2015
 specializes:
 - feed-forward-neural-network
 tags:
