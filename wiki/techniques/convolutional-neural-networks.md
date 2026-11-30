@@ -9,7 +9,7 @@ applies:
 - image-formation-model
 coverage: 2
 date_created: 2026-05-20
-date_updated: '2026-10-12'
+date_updated: '2026-11-30'
 domain:
 - deep-learning
 generalizes:
@@ -28,6 +28,7 @@ sources:
 - '[[marcus-dl-critical-appraisal-2018]]'
 - nielsen-nndl-ch06
 - yu-multiscale-2016
+- he-deep-residual-2015
 tags:
 - neural-networks
 - image-recognition

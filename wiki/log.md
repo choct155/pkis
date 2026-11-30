@@ -27884,3 +27884,6 @@
 
 ## [2026-11-30] edit | edit_node
 - pkis:concept:convolutional-neural-network: fields=['sources'] sections=[]
+
+## [2026-11-30] edit | edit_node
+- pkis:technique:convolutional-neural-networks: fields=['sources'] sections=[]
