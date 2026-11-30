@@ -14,7 +14,7 @@ component_scores:
   transfer: null
 coverage: 1
 date_created: '2026-06-11'
-date_updated: '2026-10-12'
+date_updated: '2026-11-30'
 domain:
 - deep-learning
 - computer-vision
@@ -31,6 +31,7 @@ sources:
 - murphy-pml1-intro-ch14
 - nielsen-nndl-ch06
 - yu-multiscale-2016
+- he-deep-residual-2015
 specializes:
 - convolutional-neural-networks
 tags:
