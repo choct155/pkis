@@ -44,6 +44,18 @@ Cost alerts from the Comptroller.
 <!-- - [ ] Weekly variable cost $XX.XX — exceeds threshold (date) -->
 
 ## Lab
+- [2026-11-30] Cluster `composite-credibility` idle 182d (>= 28d).
+- [2026-11-30] Cluster `compositional-query-grounding` idle 182d (>= 28d).
+- [2026-11-30] Cluster `embedding-ontology-alignment` idle 182d (>= 28d).
+- [2026-11-30] Cluster `evaluation-infrastructure` idle 182d (>= 28d).
+- [2026-11-30] Cluster `intensional-grounding` idle 182d (>= 28d).
+- [2026-11-30] Cluster `learned-symbol-grounding` idle 182d (>= 28d).
+- [2026-11-30] Cluster `model-evolution` idle 182d (>= 28d).
+- [2026-11-30] Cluster `ontological-coverage-planning` idle 182d (>= 28d).
+- [2026-11-30] Cluster `parsed-intent-calibration` idle 182d (>= 28d).
+- [2026-11-30] Cluster `research-instrumentation` idle 182d (>= 28d).
+- [2026-11-30] Cluster `retrieval-inference-tradeoff` idle 182d (>= 28d).
+- [2026-11-30] Cluster `structured-validation-truth-discovery` idle 182d (>= 28d).
 - [2026-10-18] Cluster `composite-credibility` idle 139d (>= 28d).
 - [2026-10-18] Cluster `compositional-query-grounding` idle 139d (>= 28d).
 - [2026-10-18] Cluster `embedding-ontology-alignment` idle 139d (>= 28d).

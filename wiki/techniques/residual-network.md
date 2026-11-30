@@ -13,7 +13,7 @@ component_scores:
   principled_mechanism: null
 coverage: 1
 date_created: '2026-06-09'
-date_updated: '2026-10-12'
+date_updated: '2026-11-30'
 domain:
 - deep-learning
 id: pkis:technique:residual-network
@@ -25,6 +25,7 @@ sources:
 - russell-norvig-aima-ch21
 - he-deep-2015
 - he-identity-2016
+- he-deep-residual-2015
 tags:
 - very-deep-networks
 - skip-connections

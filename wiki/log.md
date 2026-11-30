@@ -27866,3 +27866,6 @@
 
 ## [2026-11-09] edit | edit_node
 - pkis:framework:ab-testing: fields=['sources'] sections=[]
+
+## [2026-11-30] edit | edit_node
+- pkis:technique:residual-network: fields=['sources'] sections=[]
