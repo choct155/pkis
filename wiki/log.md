@@ -27869,3 +27869,6 @@
 
 ## [2026-11-30] edit | edit_node
 - pkis:technique:residual-network: fields=['sources'] sections=[]
+
+## [2026-11-30] edit | edit_node
+- pkis:technique:residual-block: fields=['sources'] sections=[]
