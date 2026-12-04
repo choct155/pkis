@@ -9,6 +9,8 @@ doc_path: ''
 domain: []
 drive_id: ''
 drive_path: ''
+evidence-for:
+- graph-transformation-position-paper
 id: pkis:source:blog-expanded
 isbn: ''
 parent_book: ''
@@ -33,3 +35,6 @@ year: null
 
 ## Connection Candidates
 [To be identified during Librarian ingest]
+
+## Connections
+- [[graph-transformation-position-paper]] — evidence-for: Google Knowledge Catalog: ~4x accuracy, up to 75% fewer tokens grounding agents in curated semantic models; supports amortization argument.

@@ -9,6 +9,8 @@ doc_path: ''
 domain: []
 drive_id: ''
 drive_path: ''
+evidence-for:
+- multidimensional-retrieval-quality-framework
 id: pkis:source:snowflake-ontology
 isbn: ''
 parent_book: ''
@@ -33,3 +35,6 @@ year: null
 
 ## Connection Candidates
 [To be identified during Librarian ingest]
+
+## Connections
+- [[multidimensional-retrieval-quality-framework]] — evidence-for: Ontology-grounded agents raise success rate 50% to 78.2% on biomedical benchmark; structural context drives gains.

@@ -9,6 +9,8 @@ doc_path: ''
 domain: []
 drive_id: ''
 drive_path: ''
+evidence-for:
+- continuous-hardening-mixture-framework
 id: pkis:source:shimmin-end
 isbn: ''
 parent_book: ''
@@ -34,3 +36,6 @@ year: null
 
 ## Connection Candidates
 [To be identified during Librarian ingest]
+
+## Connections
+- [[continuous-hardening-mixture-framework]] — evidence-for: Market shift from top-down authored ontologies to self-learning ones aligns with incremental hardening rather than big-bang modelling.

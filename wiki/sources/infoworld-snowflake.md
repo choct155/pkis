@@ -9,6 +9,8 @@ doc_path: ''
 domain: []
 drive_id: ''
 drive_path: ''
+evidence-for:
+- ontologist-positioning-hardening-stack
 id: pkis:source:infoworld-snowflake
 isbn: ''
 parent_book: ''
@@ -33,3 +35,6 @@ year: null
 
 ## Connection Candidates
 [To be identified during Librarian ingest]
+
+## Connections
+- [[ontologist-positioning-hardening-stack]] — evidence-for: Business Ontology adds owners and approval states to inferred definitions: steward role in the hardening stack, productized.

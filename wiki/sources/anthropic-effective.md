@@ -9,6 +9,8 @@ doc_path: ''
 domain: []
 drive_id: ''
 drive_path: ''
+evidence-for:
+- scaling-foil-null-hypothesis
 id: pkis:source:anthropic-effective
 isbn: ''
 parent_book: ''
@@ -33,3 +35,6 @@ year: null
 
 ## Connection Candidates
 [To be identified during Librarian ingest]
+
+## Connections
+- [[scaling-foil-null-hypothesis]] — evidence-for: Frontier-lab statement of the just-in-time context position; also concedes finite attention budget.

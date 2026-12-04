@@ -9,6 +9,8 @@ doc_path: ''
 domain: []
 drive_id: ''
 drive_path: ''
+evidence-for:
+- graph-transformation-position-paper
 id: pkis:source:snowflake-building
 isbn: ''
 parent_book: ''
@@ -33,3 +35,6 @@ year: null
 
 ## Connection Candidates
 [To be identified during Librarian ingest]
+
+## Connections
+- [[graph-transformation-position-paper]] — evidence-for: Shared semantic layer used by 5,600+ employees and agents (320k+ queries); reuse-driven amortization in practice.

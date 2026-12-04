@@ -9,6 +9,8 @@ doc_path: ''
 domain: []
 drive_id: ''
 drive_path: ''
+evidence-for:
+- scaling-foil-null-hypothesis
 id: pkis:source:snowflake-cortex
 isbn: ''
 parent_book: ''
@@ -33,3 +35,6 @@ year: null
 
 ## Connection Candidates
 [To be identified during Librarian ingest]
+
+## Connections
+- [[scaling-foil-null-hypothesis]] — evidence-for: Strongest case for inferred context (24.1% to 86.3%, $1.76 to $0.59/query) yet still ranks by authority and routes conflicts to humans.

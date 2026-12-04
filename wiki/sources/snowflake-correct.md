@@ -9,6 +9,8 @@ doc_path: ''
 domain: []
 drive_id: ''
 drive_path: ''
+evidence-for:
+- scaling-foil-null-hypothesis
 id: pkis:source:snowflake-correct
 isbn: ''
 parent_book: ''
@@ -33,3 +35,6 @@ year: null
 
 ## Connection Candidates
 [To be identified during Librarian ingest]
+
+## Connections
+- [[scaling-foil-null-hypothesis]] — evidence-for: Counter-evidence to the scaling foil: semantic views alone 89% vs 100% with steward-approved ontology; authority across conflicting definitions is not inferable.
