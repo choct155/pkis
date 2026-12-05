@@ -2530,6 +2530,7 @@
 - [[evaluation-infrastructure]] — Evaluation Infrastructure: domain-specific benchmark construction for ontology-augmented NED/NER and composite result quality (knowledge-representation) (2026-05-30)
 
 ## Hypotheses
+- [[ontological-context-reduces-answer-dispersion]] — Ontological Context Reduces Answer Dispersion and Tail Error Relative to Equivalent Prose Context (knowledge-representation, symbolic-subsymbolic, bayesian-stats) (2026-12-05)
 - [[graph-retrieval-dominates-vector-search-concept-specifi]] — Graph retrieval dominates vector similarity search for concept-specific queries () (2026-06-20)
 - [[query-coverage-as-expected-mass-of-c-q-on-encoded-conce]] — Query Coverage as Expected Mass of C(q) on Encoded Concept Nodes (knowledge-representation, bayesian-stats) (2026-06-13)
 - [[concept-typed-nodes-dominate-document-nodes-on-coverage]] — Concept-Typed Nodes Dominate Document Nodes on Coverage-Per-Token Efficiency (knowledge-representation, bayesian-stats) (2026-06-13)

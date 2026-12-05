@@ -27887,3 +27887,12 @@
 
 ## [2026-11-30] edit | edit_node
 - pkis:technique:convolutional-neural-networks: fields=['sources'] sections=[]
+
+## [2026-12-05] staged | hypothesis
+- Staged: ontological-context-reduces-answer-dispersion (id: 24382327-9ecf-4a81-99df-2cdff5627525)
+- Title: Ontological Context Reduces Answer Dispersion and Tail Error Relative to Equivalent Prose Context
+- Cluster: intensional-grounding
+
+## [2026-12-05] committed | hypothesis
+- Committed: ontological-context-reduces-answer-dispersion → hypotheses/ontological-context-reduces-answer-dispersion.md
+- IRI: pkis:hypothesis:ontological-context-reduces-answer-dispersion
