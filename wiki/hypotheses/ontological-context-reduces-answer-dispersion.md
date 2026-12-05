@@ -123,3 +123,41 @@ None collected yet. Prior (Claude's assessment, 2026-12-05):
 - [[formal-ontology]] — uses: Ontological context is the treatment condition.
 - [[neurosymbolic-ai]] — applies: Tests the hybrid case: symbolic context reduces read-time interpretation variance of a learned model.
 - [[intensional-grounding]] — belongs-to: constituent hypothesis of the intensional-grounding cluster
+
+## Theoretical Framing
+*Added 2026-12-05. Status: logically sound per Marvin's review; untested. The experiment in Open Questions is the test.*
+
+### Decoding as a map
+Treat decoding as a map from descriptions (domain) to meanings (codomain). Prose fails in two distinct ways:
+
+| Failure | Map property | Cost | Severity |
+|---|---|---|---|
+| Paraphrase (many descriptions -> one meaning) | Non-injective, but still a function | Efficiency: k equivalent encodings cost ~log2 k redundant bits (probability mass split across codewords) | Benign if equivalence is detected |
+| Ambiguity (one description -> many meanings) | Not a function; a relation | Correctness: "the meaning of D" is undefined; each read resolves it differently and unrecorded | Catastrophic |
+
+This hypothesis is about the second failure. The variance measured in the experiment is **decoding variance**, not description-length variance.
+
+### Link to MDL
+MDL only admits uniquely decodable codes. "Discrete and addressable" (the property separating symbols from learned/prose representations) is, formally, unique decodability. Symbols satisfy it by construction; prose does not, and the reading model compensates by interpretation at read time.
+
+### Ontologies are not bijective end to end
+Design pattern:
+- **Edge:** surface form -> canonical ID may be non-injective (aliases; entity resolution). Harmless as long as it is a function.
+- **Core:** ID <-> concept must be a bijection within scope. The core's job is to ensure ambiguity never reaches it.
+
+Undetected many-to-one at the edge breaks the core: two IDs minted for one concept (non-injective core = fragmentation).
+
+### Map properties -> research program
+| Property of the map | Failure when missing | PKIS cluster |
+|---|---|---|
+| Single-valued (is a function) | Ambiguity, read-time variance | intensional-grounding (this hypothesis) |
+| Injective at the core | Fragmentation, duplicate concepts | model-evolution (shadow-fragmentation-detection) |
+| Surjective onto in-scope concepts | Coverage gaps | ontological-coverage-planning |
+
+### Ontology as code (MDL hardening criterion)
+Choosing a schema is choosing a code/model class. Total description length of organizational knowledge = L(schema) + L(facts | schema). Over-elaborate ontology = overfitting (schema costs more than it saves); too thin = facts expensive to state and ambiguity left to readers.
+
+Hardening criterion: promote a concept to the graph when the reduction in L(inquiries | schema) exceeds the increase in L(schema). Complements the expected-loss rule (Delta tail-error x volume x cost per bad answer > curation cost): MDL says when a symbol pays for itself in compression; expected loss says when it pays for itself in risk.
+
+### Caution
+Read-time variance in the experiment comes from prose context. Context-dependent, superposed representations *inside* the model are a related but separate argument; do not let one stand in for the other.

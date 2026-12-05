@@ -27896,3 +27896,14 @@
 ## [2026-12-05] committed | hypothesis
 - Committed: ontological-context-reduces-answer-dispersion → hypotheses/ontological-context-reduces-answer-dispersion.md
 - IRI: pkis:hypothesis:ontological-context-reduces-answer-dispersion
+
+## [2026-12-05] edges | add_connections
+- pkis:hypothesis:ontological-context-reduces-answer-dispersion —applies→ neurosymbolic-ai
+- pkis:hypothesis:ontological-context-reduces-answer-dispersion —uses→ formal-ontology
+- pkis:hypothesis:ontological-context-reduces-answer-dispersion —uses→ expected-loss
+- pkis:hypothesis:ontological-context-reduces-answer-dispersion —contrasts-with→ retrieval-augmented-generation
+- pkis:hypothesis:ontological-context-reduces-answer-dispersion —analogous-to→ minimum-description-length
+- pkis:hypothesis:ontological-context-reduces-answer-dispersion —extends→ retrieval-dominates-inference-high-stakes-queries
+
+## [2026-12-05] edit | edit_node
+- pkis:hypothesis:ontological-context-reduces-answer-dispersion: fields=[] sections=['Theoretical Framing']
