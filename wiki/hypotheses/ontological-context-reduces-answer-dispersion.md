@@ -11,6 +11,8 @@ cluster_membership:
 - intensional-grounding
 contrasts-with:
 - retrieval-augmented-generation
+- shadow-fragmentation-detection
+- formal-coverage-model-sourcing-efficiency
 date_created: '2026-12-05'
 date_updated: '2026-12-05'
 dependent_nodes:
@@ -116,6 +118,8 @@ None collected yet. Prior (Claude's assessment, 2026-12-05):
 5. Can dispersion under prose context be estimated cheaply in production (self-consistency sampling on live inquiries) to operationalize the frequency × dispersion hardening signal?
 
 ## Connections
+- [[formal-coverage-model-sourcing-efficiency]] — contrasts-with: Complementary map failures: coverage planning addresses surjectivity onto in-scope concepts.
+- [[shadow-fragmentation-detection]] — contrasts-with: Complementary map failures: this tests single-valuedness (ambiguity); shadow fragmentation tests core injectivity (duplicate IDs).
 - [[retrieval-dominates-inference-high-stakes-queries]] — extends: Supplies the dispersion/tail term for the cost x error-rate dominance claim.
 - [[minimum-description-length]] — analogous-to: Graph = two-part code with explicit, inspectable hypothesis; learned/prose = one-part code with implicit hypothesis.
 - [[retrieval-augmented-generation]] — contrasts-with: Compares symbolic vs prose forms of retrieved context.
