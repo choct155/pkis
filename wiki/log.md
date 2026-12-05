@@ -27907,3 +27907,16 @@
 
 ## [2026-12-05] edit | edit_node
 - pkis:hypothesis:ontological-context-reduces-answer-dispersion: fields=[] sections=['Theoretical Framing']
+
+## [2026-12-05] edges | add_connections
+- pkis:hypothesis:ontological-context-reduces-answer-dispersion —contrasts-with→ shadow-fragmentation-detection
+- pkis:hypothesis:ontological-context-reduces-answer-dispersion —contrasts-with→ formal-coverage-model-sourcing-efficiency
+
+## [2026-12-05] staged | bridge-note
+- Staged: bn-20261205-insight-knowledge-graph-development-has (id: ab6ec5db-d2bd-4cb9-8962-5c061cef40a2)
+- Rationale: ## Insight
+Knowledge graph development has been framed as a **forward pass**: elicit what experts (o
+
+## [2026-12-05] committed | bridge-note
+- Committed: bn-20261205-insight-knowledge-graph-development-has → bridge-notes/bn-20261205-insight-knowledge-graph-development-has.md
+- IRI: pkis:bridge-note:bn-20261205-insight-knowledge-graph-development-has
