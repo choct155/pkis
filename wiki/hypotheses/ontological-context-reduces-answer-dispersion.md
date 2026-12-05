@@ -3,8 +3,14 @@ aliases:
 - location vs scale hypothesis
 - prose vs ontology variance test
 - write-time vs read-time disambiguation
+analogous-to:
+- minimum-description-length
+applies:
+- neurosymbolic-ai
 cluster_membership:
 - intensional-grounding
+contrasts-with:
+- retrieval-augmented-generation
 date_created: '2026-12-05'
 date_updated: '2026-12-05'
 dependent_nodes:
@@ -30,6 +36,8 @@ domain:
 - symbolic-subsymbolic
 - bayesian-stats
 evidence_nodes: []
+extends:
+- retrieval-dominates-inference-high-stakes-queries
 id: pkis:hypothesis:ontological-context-reduces-answer-dispersion
 iks_link: null
 knowledge_type: hypothesis
@@ -46,6 +54,9 @@ tags:
 - expected-loss
 title: Ontological Context Reduces Answer Dispersion and Tail Error Relative to Equivalent
   Prose Context
+uses:
+- formal-ontology
+- expected-loss
 ---
 
 ## Formal Statement
@@ -105,4 +116,10 @@ None collected yet. Prior (Claude's assessment, 2026-12-05):
 5. Can dispersion under prose context be estimated cheaply in production (self-consistency sampling on live inquiries) to operationalize the frequency × dispersion hardening signal?
 
 ## Connections
+- [[retrieval-dominates-inference-high-stakes-queries]] — extends: Supplies the dispersion/tail term for the cost x error-rate dominance claim.
+- [[minimum-description-length]] — analogous-to: Graph = two-part code with explicit, inspectable hypothesis; learned/prose = one-part code with implicit hypothesis.
+- [[retrieval-augmented-generation]] — contrasts-with: Compares symbolic vs prose forms of retrieved context.
+- [[expected-loss]] — uses: Tail-risk metric and hardening decision rule.
+- [[formal-ontology]] — uses: Ontological context is the treatment condition.
+- [[neurosymbolic-ai]] — applies: Tests the hybrid case: symbolic context reduces read-time interpretation variance of a learned model.
 - [[intensional-grounding]] — belongs-to: constituent hypothesis of the intensional-grounding cluster
