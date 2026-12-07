@@ -10,7 +10,7 @@ component_scores:
   structure: null
 coverage: 0
 date_created: '2026-06-14'
-date_updated: '2026-06-14'
+date_updated: '2026-12-07'
 domain:
 - knowledge-representation
 - bayesian-stats
@@ -23,7 +23,8 @@ knowledge_type: framework
 maturity: evolving
 needs_canonical_source: true
 related_concepts: []
-sources: []
+sources:
+- shimmin-end
 tags:
 - hardening
 - amortization
