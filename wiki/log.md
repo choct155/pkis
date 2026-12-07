@@ -27920,3 +27920,6 @@ Knowledge graph development has been framed as a **forward pass**: elicit what e
 ## [2026-12-05] committed | bridge-note
 - Committed: bn-20261205-insight-knowledge-graph-development-has → bridge-notes/bn-20261205-insight-knowledge-graph-development-has.md
 - IRI: pkis:bridge-note:bn-20261205-insight-knowledge-graph-development-has
+
+## [2026-12-07] edit | edit_node
+- pkis:framework:ontologist-positioning-hardening-stack: fields=['sources'] sections=[]

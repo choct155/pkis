@@ -10,7 +10,7 @@ component_scores:
   structure: null
 coverage: 0
 date_created: '2026-06-14'
-date_updated: '2026-06-14'
+date_updated: '2026-12-07'
 domain:
 - knowledge-representation
 id: pkis:framework:ontologist-positioning-hardening-stack
@@ -19,7 +19,10 @@ linked_nodes: []
 maturity: evolving
 needs_canonical_source: true
 related_concepts: []
-sources: []
+sources:
+- infoworld-snowflake
+- shimmin-end
+- snowflake-correct
 tags:
 - ontology-engineering
 - hardening
