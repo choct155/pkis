@@ -4,7 +4,7 @@ also_type:
 - framework
 coverage: 9
 date_created: 2026-05-20
-date_updated: '2026-06-20'
+date_updated: '2026-12-07'
 domain:
 - knowledge-representation
 - deep-learning
@@ -38,6 +38,7 @@ sources:
 - wu-stark-2024
 - gulli-agentic-design-patterns-ch14
 - gulli-agentic-design-patterns-ch22
+- cio-rag
 tags:
 - llm
 - information-retrieval

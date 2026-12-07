@@ -27923,3 +27923,6 @@ Knowledge graph development has been framed as a **forward pass**: elicit what e
 
 ## [2026-12-07] edit | edit_node
 - pkis:framework:ontologist-positioning-hardening-stack: fields=['sources'] sections=[]
+
+## [2026-12-07] edit | edit_node
+- pkis:technique:retrieval-augmented-generation: fields=['sources'] sections=[]
