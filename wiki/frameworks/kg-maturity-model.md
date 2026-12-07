@@ -4,7 +4,7 @@ also_type:
 - concept
 coverage: 1
 date_created: 2026-05-20
-date_updated: '2026-06-20'
+date_updated: '2026-12-07'
 domain:
 - knowledge-representation
 id: pkis:framework:kg-maturity-model
@@ -19,6 +19,7 @@ related_concepts:
 sources:
 - '[[kg-evaluation-bloomberg-2024]]'
 - allemang-semantic-web-ch16
+- shimmin-end
 tags:
 - ontology
 - knowledge-graphs
