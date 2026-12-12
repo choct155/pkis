@@ -1,6 +1,7 @@
 # PKIS Wiki Index
 
 ## Sources
+- [[rumiantsau-semantic-2026]] — Semantic Layers for Reliable LLM-Powered Data Analytics: A Paired Benchmark of Accuracy and Hallucination Across Three Frontier Models () (2026-12-12)
 - [[ganz-semantic-2026]] — Semantic Layer vs. Text-to-SQL: 2026 Benchmark Update () (2026-12-12)
 - [[sun-headtotail-2024]] — Head-to-Tail: How Knowledgeable are Large Language Models (LLMs)? A.K.A. Will LLMs Replace Knowledge Graphs? () (2026-12-12)
 - [[han-rag-2025]] — RAG vs. GraphRAG: A Systematic Evaluation and Key Insights () (2026-12-12)
