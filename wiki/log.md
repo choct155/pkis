@@ -27951,3 +27951,7 @@ Knowledge graph development has been framed as a **forward pass**: elicit what e
 ## [2026-12-12] committed | source
 - Committed: he-gretriever-2024 → sources/he-gretriever-2024.md
 - IRI: pkis:source:he-gretriever-2024
+
+## [2026-12-12] committed | source
+- Committed: gutirrez-hipporag-2024 → sources/gutirrez-hipporag-2024.md
+- IRI: pkis:source:gutirrez-hipporag-2024

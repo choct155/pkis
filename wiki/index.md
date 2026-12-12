@@ -1,6 +1,7 @@
 # PKIS Wiki Index
 
 ## Sources
+- [[gutirrez-hipporag-2024]] — HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models () (2026-12-12)
 - [[he-gretriever-2024]] — G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering () (2026-12-12)
 - [[manheim-categorizing-2018]] — Categorizing Variants of Goodhart's Law () (2026-11-03)
 - [[thomas-the-2020]] — The Problem with Metrics is a Fundamental Problem for AI () (2026-11-03)
