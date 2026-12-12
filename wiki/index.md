@@ -1,6 +1,7 @@
 # PKIS Wiki Index
 
 ## Sources
+- [[ganz-semantic-2026]] — Semantic Layer vs. Text-to-SQL: 2026 Benchmark Update () (2026-12-12)
 - [[sun-headtotail-2024]] — Head-to-Tail: How Knowledgeable are Large Language Models (LLMs)? A.K.A. Will LLMs Replace Knowledge Graphs? () (2026-12-12)
 - [[han-rag-2025]] — RAG vs. GraphRAG: A Systematic Evaluation and Key Insights () (2026-12-12)
 - [[potts-lazygraphrag-2024]] — LazyGraphRAG: Setting a new standard for quality and cost () (2026-12-12)

@@ -28030,3 +28030,7 @@ Knowledge graph development has been framed as a **forward pass**: elicit what e
 ## [2026-12-12] committed | source
 - Committed: sun-headtotail-2024 → sources/sun-headtotail-2024.md
 - IRI: pkis:source:sun-headtotail-2024
+
+## [2026-12-12] committed | source
+- Committed: ganz-semantic-2026 → sources/ganz-semantic-2026.md
+- IRI: pkis:source:ganz-semantic-2026
