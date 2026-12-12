@@ -1,6 +1,7 @@
 # PKIS Wiki Index
 
 ## Sources
+- [[sequeda-a-2023]] — A Benchmark to Understand the Role of Knowledge Graphs on Large Language Model's Accuracy for Question Answering on Enterprise SQL Databases () (2026-12-12)
 - [[xu-retrievalaugmented-2024-1]] — Retrieval-Augmented Generation with Knowledge Graphs for Customer Service Question Answering () (2026-12-12)
 - [[li-simple-2024]] — Simple Is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation (SubgraphRAG) () (2026-12-12)
 - [[gutirrez-hipporag-2024]] — HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models () (2026-12-12)

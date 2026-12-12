@@ -27992,3 +27992,7 @@ Knowledge graph development has been framed as a **forward pass**: elicit what e
 ## [2026-12-12] committed | source
 - Committed: xu-retrievalaugmented-2024-1 → sources/xu-retrievalaugmented-2024-1.md
 - IRI: pkis:source:xu-retrievalaugmented-2024-1
+
+## [2026-12-12] committed | source
+- Committed: sequeda-a-2023 → sources/sequeda-a-2023.md
+- IRI: pkis:source:sequeda-a-2023
