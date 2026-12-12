@@ -10,6 +10,8 @@ drive_path: ''
 id: pkis:source:sequeda-a-2023
 source_url: https://arxiv.org/abs/2311.07509
 status: unread
+superseded-by:
+- sequeda-kg-benchmark-llm-2023
 tags: []
 title: A Benchmark to Understand the Role of Knowledge Graphs on Large Language Model's
   Accuracy for Question Answering on Enterprise SQL Databases
@@ -35,3 +37,6 @@ Enterprise applications of Large Language Models (LLMs) hold promise for questio
 
 ## Notes
 data.world (Sequeda, Allemang, Jacob). GPT-4 zero-shot over enterprise SQL: 16% accuracy; over KG representation of same DB: 54%. Insurance domain. Direct test of ontology-backed vs raw-schema query generation.
+
+## Connections
+- [[sequeda-kg-benchmark-llm-2023]] — superseded-by: Duplicate stub created 2026-12-12; the existing node is the canonical, fully ingested entry for the same data.world benchmark.

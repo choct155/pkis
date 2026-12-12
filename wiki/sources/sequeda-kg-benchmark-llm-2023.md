@@ -20,6 +20,8 @@ drive_id: 1UU3sRe8QaDPbct9kddNyIo29v6WfKmMt
 drive_path: PKIS/sources/papers/A Benchmark to Understand the Role of Knowledge Graphs
   on Large Language Model's Accuracy for Question Answering on Enterprise SQL Databases
   - Sequeda, Allemang.pdf
+evidence-for:
+- retrieval-dominates-inference-high-stakes-queries
 id: pkis:source:sequeda-kg-benchmark-llm-2023
 source_url: ''
 status: unread
@@ -91,3 +93,6 @@ The experimental setup uses zero-shot prompts to GPT-4 — for SQL, the DDL is i
 - [[neurosymbolic-ai]] — uses: LLM (neural) + OWL/SPARQL (symbolic) hybrid is a neurosymbolic architecture for enterprise QA; this paper provides empirical evidence for the hybrid advantage
 - [[semantic-parsing]] — relates: text-to-SPARQL (via OWL ontology) is a form of semantic parsing; this benchmark quantifies the accuracy advantage of ontology-guided semantic parsing over raw DDL-guided SQL parsing
 - [[llm-hallucination]] — grounds: the benchmark provides empirical evidence that ontological structure suppresses class/property hallucinations in SPARQL while hallucinations persist in SQL; partial support for the hypothesis that formal structure constrains LLM output
+
+## Connections
+- [[retrieval-dominates-inference-high-stakes-queries]] — evidence-for: Same model, same questions: ontology-backed SPARQL 54.2% vs raw-schema SQL 16.7%; SQL falls to 0% on 5+ table questions while KG holds 35-38%. Failure mode shifts from hallucination to path error.

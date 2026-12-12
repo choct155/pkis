@@ -3,6 +3,8 @@ aliases: []
 authors: Haoyu Han, Li Ma, Yu Wang, Harry Shomer, Yongjia Lei, Zhisheng Qi, Kai Guo,
   Zhigang Hua, Bo Long, Hui Liu, Charu C. Aggarwal, Jiliang Tang
 concepts: []
+contrasts-with:
+- graph-rag
 date_added: '2026-12-12'
 doi: ''
 domain: []
@@ -35,3 +37,6 @@ Retrieval-Augmented Generation (RAG) improves large language models (LLMs) by re
 
 ## Notes
 Han et al. Controlled comparison on text benchmarks: complementary, no consistent winner. RAG better on single-hop/detail QA; GraphRAG better on multi-hop. LLM-as-judge for summarization shows strong position effects. Key counter-evidence; note it tests LLM-built graphs over text, not curated KGs.
+
+## Connections
+- [[graph-rag]] — contrasts-with: Controlled evaluation finds RAG and LLM-built GraphRAG complementary: RAG wins single-hop/detail, GraphRAG multi-hop. Counter-evidence scoped to text-extracted graphs, not curated KGs.

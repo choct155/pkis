@@ -10,6 +10,8 @@ domain:
 - deep-learning
 - symbolic-subsymbolic
 id: pkis:technique:graph-rag
+illustrated-by:
+- potts-lazygraphrag-2024
 knowledge_type: technique
 maturity: evolving
 related_concepts:
@@ -57,3 +59,6 @@ understanding: 0
 A specialization of RAG that replaces flat vector-database retrieval with graph-structured knowledge organization, enabling multi-hop reasoning, explicit entity-relation retrieval, and structure-aware knowledge integration into LLM generation.
 
 Classification note: assigned as technique but also functions as framework — GraphRAG defines a paradigm (knowledge organization → graph retrieval → knowledge integration) organizing concepts, techniques, and results into a coherent architecture; the three-way taxonomy (knowledge-based, index-based, hybrid) further structures the design space.
+
+## Connections
+- [[potts-lazygraphrag-2024]] — illustrated-by: LazyGraphRAG cuts LLM-constructed graph indexing to vector-RAG cost (0.1% of full GraphRAG); the cost frontier for graphs built from text.
