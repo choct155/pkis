@@ -28004,3 +28004,29 @@ Knowledge graph development has been framed as a **forward pass**: elicit what e
 ## [2026-12-12] committed | source
 - Committed: han-rag-2025 → sources/han-rag-2025.md
 - IRI: pkis:source:han-rag-2025
+
+## [2026-12-12] edges | add_connections
+- pkis:source:sequeda-a-2023 —superseded-by→ sequeda-kg-benchmark-llm-2023
+- pkis:source:sequeda-kg-benchmark-llm-2023 —evidence-for→ retrieval-dominates-inference-high-stakes-queries
+- pkis:source:xu-retrievalaugmented-2024-1 —evidence-for→ concept-typed-nodes-dominate-document-nodes-on-coverage
+- pkis:source:han-rag-2025 —contrasts-with→ graph-rag
+- pkis:technique:graph-rag —illustrated-by→ potts-lazygraphrag-2024
+
+## [2026-12-12] staged | source-stub
+- Staged: sun-headtotail-2024 (id: f5eb5ffa-5fc2-4ff6-b57a-d008263483ee)
+- Title: Head-to-Tail: How Knowledgeable are Large Language Models (LLMs)? A.K.A. Will LLMs Replace Knowledge Graphs?
+- Enrichment: full
+
+## [2026-12-12] staged | source-stub
+- Staged: ganz-semantic-2026 (id: c88bf093-d7c1-4fa3-8e39-c242e992f66d)
+- Title: Semantic Layer vs. Text-to-SQL: 2026 Benchmark Update
+- Enrichment: partial
+
+## [2026-12-12] staged | source-stub
+- Staged: rumiantsau-semantic-2026 (id: b78ef42c-b16b-4a8e-9a97-0ce6c3de2d5f)
+- Title: Semantic Layers for Reliable LLM-Powered Data Analytics: A Paired Benchmark of Accuracy and Hallucination Across Three Frontier Models
+- Enrichment: full
+
+## [2026-12-12] committed | source
+- Committed: sun-headtotail-2024 → sources/sun-headtotail-2024.md
+- IRI: pkis:source:sun-headtotail-2024

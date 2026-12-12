@@ -1,6 +1,7 @@
 # PKIS Wiki Index
 
 ## Sources
+- [[sun-headtotail-2024]] — Head-to-Tail: How Knowledgeable are Large Language Models (LLMs)? A.K.A. Will LLMs Replace Knowledge Graphs? () (2026-12-12)
 - [[han-rag-2025]] — RAG vs. GraphRAG: A Systematic Evaluation and Key Insights () (2026-12-12)
 - [[potts-lazygraphrag-2024]] — LazyGraphRAG: Setting a new standard for quality and cost () (2026-12-12)
 - [[sequeda-a-2023]] — A Benchmark to Understand the Role of Knowledge Graphs on Large Language Model's Accuracy for Question Answering on Enterprise SQL Databases () (2026-12-12)
