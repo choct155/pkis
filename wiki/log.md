@@ -27959,3 +27959,36 @@ Knowledge graph development has been framed as a **forward pass**: elicit what e
 ## [2026-12-12] committed | source
 - Committed: li-simple-2024 → sources/li-simple-2024.md
 - IRI: pkis:source:li-simple-2024
+
+## [2026-12-12] edges | add_connections
+- pkis:hypothesis:concept-typed-nodes-dominate-document-nodes-on-coverage —illustrated-by→ he-gretriever-2024
+- pkis:hypothesis:concept-typed-nodes-dominate-document-nodes-on-coverage —illustrated-by→ gutirrez-hipporag-2024
+- pkis:hypothesis:concept-typed-nodes-dominate-document-nodes-on-coverage —illustrated-by→ li-simple-2024
+- pkis:technique:coverage-driven-graph-traversal —illustrated-by→ he-gretriever-2024
+- pkis:technique:coverage-driven-graph-traversal —illustrated-by→ gutirrez-hipporag-2024
+- pkis:technique:coverage-driven-graph-traversal —illustrated-by→ li-simple-2024
+- pkis:technique:personalized-pagerank-for-retrieval —implemented-by→ gutirrez-hipporag-2024
+
+## [2026-12-12] staged | source-stub
+- Staged: xu-retrievalaugmented-2024-1 (id: 3c47154f-7877-4ab9-8ca1-696875fbcdfe)
+- Title: Retrieval-Augmented Generation with Knowledge Graphs for Customer Service Question Answering
+- Enrichment: full
+
+## [2026-12-12] staged | source-stub
+- Staged: sequeda-a-2023 (id: a484d9eb-27d3-4ca3-9550-d2eed5ab3822)
+- Title: A Benchmark to Understand the Role of Knowledge Graphs on Large Language Model's Accuracy for Question Answering on Enterprise SQL Databases
+- Enrichment: full
+
+## [2026-12-12] staged | source-stub
+- Staged: potts-lazygraphrag-2024 (id: aea8be7d-7bf5-4cea-a379-b946562c219d)
+- Title: LazyGraphRAG: Setting a new standard for quality and cost
+- Enrichment: full
+
+## [2026-12-12] staged | source-stub
+- Staged: han-rag-2025 (id: 189f32d2-c536-46a7-b50b-f9c05bd5e999)
+- Title: RAG vs. GraphRAG: A Systematic Evaluation and Key Insights
+- Enrichment: full
+
+## [2026-12-12] committed | source
+- Committed: xu-retrievalaugmented-2024-1 → sources/xu-retrievalaugmented-2024-1.md
+- IRI: pkis:source:xu-retrievalaugmented-2024-1
