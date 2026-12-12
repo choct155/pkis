@@ -28000,3 +28000,7 @@ Knowledge graph development has been framed as a **forward pass**: elicit what e
 ## [2026-12-12] committed | source
 - Committed: potts-lazygraphrag-2024 → sources/potts-lazygraphrag-2024.md
 - IRI: pkis:source:potts-lazygraphrag-2024
+
+## [2026-12-12] committed | source
+- Committed: han-rag-2025 → sources/han-rag-2025.md
+- IRI: pkis:source:han-rag-2025
