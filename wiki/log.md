@@ -27932,3 +27932,22 @@ Knowledge graph development has been framed as a **forward pass**: elicit what e
 
 ## [2026-12-07] edit | edit_node
 - pkis:framework:kg-maturity-model: fields=['sources'] sections=[]
+
+## [2026-12-12] staged | source-stub
+- Staged: he-gretriever-2024 (id: 0582268f-4965-4428-b1eb-b0c2767e4bbf)
+- Title: G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering
+- Enrichment: full
+
+## [2026-12-12] staged | source-stub
+- Staged: gutirrez-hipporag-2024 (id: 8948941b-787a-402b-b973-20fed6ec2115)
+- Title: HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models
+- Enrichment: full
+
+## [2026-12-12] staged | source-stub
+- Staged: li-simple-2024 (id: 2f471643-7df9-4034-9338-96bf2b71be33)
+- Title: Simple Is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation (SubgraphRAG)
+- Enrichment: full
+
+## [2026-12-12] committed | source
+- Committed: he-gretriever-2024 → sources/he-gretriever-2024.md
+- IRI: pkis:source:he-gretriever-2024

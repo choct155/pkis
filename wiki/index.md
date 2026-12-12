@@ -1,6 +1,7 @@
 # PKIS Wiki Index
 
 ## Sources
+- [[he-gretriever-2024]] — G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering () (2026-12-12)
 - [[manheim-categorizing-2018]] — Categorizing Variants of Goodhart's Law () (2026-11-03)
 - [[thomas-the-2020]] — The Problem with Metrics is a Fundamental Problem for AI () (2026-11-03)
 - [[elmhamdi-on-2024]] — On Goodhart's law, with an application to value alignment () (2026-11-03)
