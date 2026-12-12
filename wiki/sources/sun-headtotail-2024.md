@@ -7,6 +7,8 @@ doi: ''
 domain: []
 drive_id: ''
 drive_path: ''
+evidence-for:
+- retrieval-dominates-inference-high-stakes-queries
 id: pkis:source:sun-headtotail-2024
 source_url: https://arxiv.org/abs/2308.10168
 status: unread
@@ -35,3 +37,6 @@ Since the recent prosperity of Large Language Models (LLMs), there have been int
 
 ## Notes
 Sun et al. (Meta), NAACL 2024. 18K QA pairs bucketed by entity popularity. GPT-4 accuracy declines head->torso->tail, ~31% average; only 48% even on head entities (open domain). Attributes tail failure to sparse training data. Key for house-view argument: proprietary/low-density entities are worst case for parametric knowledge. Caveat: 2023-era models.
+
+## Connections
+- [[retrieval-dominates-inference-high-stakes-queries]] — evidence-for: Parametric factual accuracy falls from head to tail entities (~31% avg for GPT-4); proprietary or low-density entities are the worst case for inference-only answers.

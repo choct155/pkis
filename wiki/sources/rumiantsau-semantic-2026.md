@@ -7,6 +7,8 @@ doi: ''
 domain: []
 drive_id: ''
 drive_path: ''
+evidence-for:
+- retrieval-dominates-inference-high-stakes-queries
 id: pkis:source:rumiantsau-semantic-2026
 source_url: https://arxiv.org/abs/2604.25149
 status: unread
@@ -35,3 +37,6 @@ LLMs deployed for natural-language querying of analytical databases suffer from 
 
 ## Notes
 Rumiantsau, Fokeev. Independent paired design: schema-only vs schema + 4 KB hand-authored semantic document. +17 to +23 pp across three frontier models; all cross-cluster comparisons p<0.01; models indistinguishable within condition. Lit review cites Bayer pharmacovigilance: GPT-4 8.3% schema-only vs 78.3% with business-context doc. Cleanest non-vendor evidence for curated semantics.
+
+## Connections
+- [[retrieval-dominates-inference-high-stakes-queries]] — evidence-for: Independent paired benchmark: hand-authored semantic context adds 17-23 pp across three frontier models, p<0.01.
