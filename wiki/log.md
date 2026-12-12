@@ -28038,3 +28038,18 @@ Knowledge graph development has been framed as a **forward pass**: elicit what e
 ## [2026-12-12] committed | source
 - Committed: rumiantsau-semantic-2026 → sources/rumiantsau-semantic-2026.md
 - IRI: pkis:source:rumiantsau-semantic-2026
+
+## [2026-12-12] edges | add_connections
+- pkis:source:sun-headtotail-2024 —evidence-for→ retrieval-dominates-inference-high-stakes-queries
+- pkis:source:ganz-semantic-2026 —evidence-for→ retrieval-dominates-inference-high-stakes-queries
+- pkis:source:rumiantsau-semantic-2026 —evidence-for→ retrieval-dominates-inference-high-stakes-queries
+- pkis:source:ganz-semantic-2026 —extends→ sequeda-kg-benchmark-llm-2023
+
+## [2026-12-12] staged | hypothesis
+- Staged: ontology-canonical-query-layers-as-projections (id: bd3b7cfd-0f67-43ec-8b11-36ccf687d31e)
+- Title: Ontology as Canonical Model with Query Layers as Structure-Preserving Projections
+- Cluster: retrieval-inference-tradeoff
+
+## [2026-12-12] committed | hypothesis
+- Committed: ontology-canonical-query-layers-as-projections → hypotheses/ontology-canonical-query-layers-as-projections.md
+- IRI: pkis:hypothesis:ontology-canonical-query-layers-as-projections
