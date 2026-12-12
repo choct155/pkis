@@ -19,6 +19,9 @@ id: pkis:technique:coverage-driven-graph-traversal
 illustrated-by:
 - gruninger-methodology-1995
 - knowledge-infrastructure-explainer
+- he-gretriever-2024
+- gutirrez-hipporag-2024
+- li-simple-2024
 knowledge_type: technique
 linked_nodes: []
 maturity: evolving
@@ -101,6 +104,9 @@ The ranking function R is itself an amortized quantity. At construction time, en
 [To be populated when a canonical source is attached]
 
 ## Connections
+- [[li-simple-2024]] — illustrated-by: Learned scorer as a pluggable ranking function R with a size budget in place of the epsilon threshold.
+- [[gutirrez-hipporag-2024]] — illustrated-by: PPR as a ranking function R over the frontier, seeded by linked query concepts.
+- [[he-gretriever-2024]] — illustrated-by: PCST is a joint (non-greedy) alternative to frontier expansion under the same coverage-vs-size objective.
 - [[gruninger-methodology-1995]] — illustrated-by: Competency questions define traversal termination criterion: coverage of all CQs maps onto the sufficiency threshold epsilon.
 [To be populated during integration]
 

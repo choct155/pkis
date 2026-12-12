@@ -20,6 +20,13 @@ domain:
 evidence_nodes: []
 id: pkis:hypothesis:concept-typed-nodes-dominate-document-nodes-on-coverage
 iks_link: null
+illustrated-by:
+- knowledge-infrastructure-explainer
+- retrieval-efficiency-example
+- retrieval-efficiency-explainer
+- he-gretriever-2024
+- gutirrez-hipporag-2024
+- li-simple-2024
 knowledge_type: hypothesis
 origin: research-program
 research_program_cluster: retrieval-inference-tradeoff
@@ -32,10 +39,6 @@ tags:
 - concept-nodes
 - cost-model
 title: Concept-Typed Nodes Dominate Document Nodes on Coverage-Per-Token Efficiency
-illustrated-by:
-- knowledge-infrastructure-explainer
-- retrieval-efficiency-example
-- retrieval-efficiency-explainer
 ---
 
 ## Formal Statement
@@ -63,4 +66,7 @@ Qualitative: PKIS operational experience confirms that pulling a concept node re
 How do we construct a query benchmark that samples representatively from C(q) distributions across organizational query types? What is the empirical distribution of tokens(d) / I(q;d) for document retrieval at our query volumes? How does efficiency degrade as graph coverage of C(q) decreases — i.e. what is the cost of coverage gaps?
 
 ## Connections
+- [[li-simple-2024]] — illustrated-by: Learned triple scorer with budget-sized subgraphs; its token-vs-call latency ratios support single-pass over-retrieval within the efficiency framing.
+- [[gutirrez-hipporag-2024]] — illustrated-by: PPR seeded from query concepts bounds the retrieved neighbourhood by decaying relevance rather than fixed hops; reports 10-20x lower cost than iterative retrieval.
+- [[he-gretriever-2024]] — illustrated-by: PCST subgraph retrieval extends Eff(q,n) from single nodes to subgraphs: maximise query-relevance prize under an edge-cost (token) budget.
 - [[retrieval-inference-tradeoff]] — belongs-to: constituent hypothesis of the retrieval-inference-tradeoff cluster

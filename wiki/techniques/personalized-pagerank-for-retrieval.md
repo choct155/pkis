@@ -20,6 +20,8 @@ domain:
 - knowledge-representation
 - machine-learning
 id: pkis:technique:personalized-pagerank-for-retrieval
+implemented-by:
+- gutirrez-hipporag-2024
 instantiates:
 - coverage-driven-graph-traversal
 knowledge_type: technique
@@ -44,6 +46,7 @@ Graph-based ranking that scores nodes by the stationary distribution of a random
 [To be populated when a canonical source is attached]
 
 ## Connections
+- [[gutirrez-hipporag-2024]] — implemented-by: HippoRAG is the canonical PPR-for-retrieval system.
 - [[dense-passage-retrieval]] — contrasts-with: structural relevance propagated over typed edges vs independent surface-embedding similarity
 - [[coverage-driven-graph-traversal]] — instantiates: PPR is a concrete pluggable ranking function R over the typed knowledge graph
 [To be populated during integration]
