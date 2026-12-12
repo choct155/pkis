@@ -27996,3 +27996,7 @@ Knowledge graph development has been framed as a **forward pass**: elicit what e
 ## [2026-12-12] committed | source
 - Committed: sequeda-a-2023 → sources/sequeda-a-2023.md
 - IRI: pkis:source:sequeda-a-2023
+
+## [2026-12-12] committed | source
+- Committed: potts-lazygraphrag-2024 → sources/potts-lazygraphrag-2024.md
+- IRI: pkis:source:potts-lazygraphrag-2024
